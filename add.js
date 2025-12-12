@@ -77,6 +77,7 @@ function createEmployeeObject() {
 
     let emp = new EmployeePayroll();
 
+    emp._id = new Date().getTime;
     emp.name = document.getElementById("name").value;
     emp.profilePic = document.querySelector("input[name='profile']:checked")?.value || "";
     emp.gender = document.querySelector("input[name='gender']:checked")?.value || "";
